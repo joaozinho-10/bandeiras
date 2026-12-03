@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Bandeira da Noruega</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #e9ecef;
+        }
+        canvas {
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="bandeira" width="1100" height="800"></canvas>
+
+    <script>
+        const canvas = document.getElementById('bandeira');
+        const ctx = canvas.getContext('2d');
+
+       
+        const w = canvas.width;   
+        const h = canvas.height;  
+        const m = h / 16;         
+
+     
+        const vermelho = '#BA0C2F';
+        const azul     = '#00205B';
+        const branco   = '#FFFFFF';
+
+      
+        ctx.fillStyle = vermelho;
+        ctx.fillRect(0, 0, w, h);
+
+        
+        ctx.fillStyle = branco;
+        ctx.fillRect(0, 6 * m, w, 4 * m);          
+
+        
+        ctx.fillRect(6 * m, 0, 4 * m, h);           
+       
+        ctx.fillStyle = azul;
+        ctx.fillRect(0, 7 * m, w, 2 * m);           
+
+        
+        ctx.fillRect(7 * m, 0, 2 * m, h);           
+    </script>
+</body>
+</html>
